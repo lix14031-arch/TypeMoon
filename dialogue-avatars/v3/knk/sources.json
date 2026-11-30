@@ -1,0 +1,331 @@
+{
+  "world": "Kara no Kyoukai",
+  "scope": "V2.3 referenced characters only",
+  "characters": [
+    {
+      "id": "shiki",
+      "name": "两仪式",
+      "status": "complete",
+      "qualityIssues": [],
+      "sourceUrl": "https://www.karanokyoukai.com/archive/images/images-c3/chap3_cut/p020.jpg",
+      "sourcePage": "https://www.karanokyoukai.com/archive/chapter3.html",
+      "sourceMedia": null,
+      "sourceWork": null,
+      "sourceType": "official_movie_website",
+      "notes": "第三章电影官网场景图，蓝色和服基础形象。"
+    },
+    {
+      "id": "shiki-male",
+      "name": "两仪织",
+      "status": "complete",
+      "qualityIssues": [],
+      "sourceUrl": "https://www.karanokyoukai.com/archive/images/images-c2/chap2_cut/p020.jpg",
+      "sourcePage": "https://www.karanokyoukai.com/archive/chapter2.html",
+      "sourceMedia": null,
+      "sourceWork": null,
+      "sourceType": "official_movie_website",
+      "notes": "第二章电影官网：织的黄色和服共体形象；裁去右侧干也，保留原画，不绘制男性肉身。"
+    },
+    {
+      "id": "void-shiki",
+      "name": "「两仪式」",
+      "status": "complete",
+      "qualityIssues": [],
+      "sourceUrl": "https://www.karanokyoukai.com/archive/images/images-cLC/chapL_cut/p002.jpg",
+      "sourcePage": "https://www.karanokyoukai.com/archive/chapterL.html",
+      "sourceMedia": null,
+      "sourceWork": null,
+      "sourceType": "official_movie_website",
+      "notes": "电影终章白色和服，不使用FGO Saber形象。"
+    },
+    {
+      "id": "mikiya",
+      "name": "黑桐干也",
+      "status": "complete",
+      "qualityIssues": [],
+      "sourceUrl": "https://static.wikia.nocookie.net/typemoon/images/0/0e/Mikiya_Kokutou.png/revision/latest?cb=20141109232632",
+      "sourcePage": "https://typemoon.fandom.com/wiki/File:Mikiya_Kokutou.png",
+      "sourceMedia": null,
+      "sourceWork": null,
+      "sourceType": "movie_art_rehosted_by_wiki",
+      "notes": "电影版角色宣传立绘，Wiki转载；与电影官方人物外形及设定页交叉对应。"
+    },
+    {
+      "id": "touko",
+      "name": "苍崎橙子",
+      "status": "complete",
+      "qualityIssues": [],
+      "sourceUrl": "https://static.wikia.nocookie.net/typemoon/images/a/a2/KNK_Touko.png/revision/latest?cb=20141109233028",
+      "sourcePage": "https://typemoon.fandom.com/wiki/File:KNK_Touko.png",
+      "sourceMedia": null,
+      "sourceWork": null,
+      "sourceType": "movie_art_rehosted_by_wiki",
+      "notes": "空境电影版白衬衣、马甲、眼镜宣传立绘，Wiki转载；不是魔夜橙子。"
+    },
+    {
+      "id": "kirie",
+      "name": "巫条雾绘",
+      "status": "complete",
+      "qualityIssues": [],
+      "sourceUrl": "https://www.karanokyoukai.com/archive/images/images-c1/chap1_cut/p015.jpg",
+      "sourcePage": "https://www.karanokyoukai.com/archive/index.html",
+      "sourceMedia": null,
+      "sourceWork": "空之境界 第一章 俯瞰风景",
+      "sourceType": "official_movie_website",
+      "notes": "第一章电影官网场景图，雾绘的第二身体，白色病服与黑色长发。裁为单人上半身，保留电影原始夜景与微发光效果。"
+    },
+    {
+      "id": "azaka",
+      "name": "黑桐鲜花",
+      "status": "complete",
+      "qualityIssues": [],
+      "sourceUrl": "https://static.wikia.nocookie.net/typemoon/images/4/4d/Azaka_Kokutou.png/revision/latest?cb=20121017231027",
+      "sourcePage": "https://typemoon.fandom.com/wiki/File:Azaka_Kokutou.png",
+      "sourceMedia": null,
+      "sourceWork": null,
+      "sourceType": "movie_art_rehosted_by_wiki",
+      "notes": "空境电影版礼园制服宣传立绘，Wiki转载。"
+    },
+    {
+      "id": "akitaka",
+      "name": "砚木秋隆",
+      "status": "complete",
+      "qualityIssues": [],
+      "sourceUrl": "https://static.wikia.nocookie.net/typemoon/images/c/cf/AkitakaSuzurigi.png/revision/latest?cb=20190106181633",
+      "sourcePage": "https://typemoon.fandom.com/wiki/Akitaka_Suzurigi",
+      "sourceMedia": "《空之境界》剧场版角色形象的Lycee授权卡牌 CH-1892，SILVER BLITZ，2009",
+      "sourceWork": null,
+      "sourceType": "third-party reprint of identified official source",
+      "notes": [
+        "电影正片另有候选但分辨率低或被图床水印覆盖；本图是授权衍生卡牌图，不是正片截图。",
+        "原图348×490；裁除卡框与右下文字后适度放大。"
+      ]
+    },
+    {
+      "id": "gakuto",
+      "name": "学人",
+      "status": "complete",
+      "qualityIssues": [],
+      "sourceUrl": "https://static.wikia.nocookie.net/typemoon/images/6/6f/Gakuto.png/revision/latest?cb=20190106161059",
+      "sourcePage": "https://typemoon.fandom.com/wiki/Gakuto",
+      "sourceMedia": "武内崇《春と月と空と》收录《空之境界》电影人物设定，大学生形象",
+      "sourceWork": null,
+      "sourceType": "third-party reprint of identified official source",
+      "notes": [
+        "保留原始黑白电影设定；未擅自补色。",
+        "未取得足够清晰的单角色电影彩色截图；提供设定图备用，不能声称满足彩色成片效果。"
+      ]
+    },
+    {
+      "id": "daisuke",
+      "name": "秋巳大辅",
+      "status": "complete",
+      "qualityIssues": [],
+      "sourceUrl": "https://ami.animecharactersdatabase.com/uploads/chars/32812-1801300103.jpg",
+      "sourcePage": "https://www.animecharactersdatabase.com/characters.php?id=76442",
+      "sourceMedia": "《空之境界》电影版，秋巳大辅正片截图",
+      "sourceWork": null,
+      "sourceType": "third-party reprint of identified official source",
+      "notes": [
+        "原始截图381×451，头顶原图略有裁切，单角色上半身。"
+      ]
+    },
+    {
+      "id": "lio",
+      "name": "白纯里绪",
+      "status": "complete",
+      "qualityIssues": [],
+      "sourceUrl": "https://static.wikia.nocookie.net/typemoon/images/3/31/Shirazumi_lio.png/revision/latest?cb=20120804111006",
+      "sourcePage": "https://typemoon.fandom.com/wiki/File:Shirazumi_lio.png",
+      "sourceMedia": null,
+      "sourceWork": "空之境界 杀人考察（前）/后篇前史",
+      "sourceType": "movie_image_rehosted_by_wiki",
+      "notes": "第二章/前史的电影学生时期，棕色短发与白衬衣，保留平静上半身。此基础图不声称是后篇金发异变形态；不采用官网第七章p025帽装人物，以免将其他人物误认里绪。"
+    },
+    {
+      "id": "fujino",
+      "name": "浅上藤乃",
+      "status": "complete",
+      "qualityIssues": [],
+      "sourceUrl": "https://static.wikia.nocookie.net/typemoon/images/4/4b/Fujino_Asagami.png/revision/latest?cb=20121017231402",
+      "sourcePage": "https://typemoon.fandom.com/wiki/File:Fujino_Asagami.png",
+      "sourceMedia": null,
+      "sourceWork": null,
+      "sourceType": "movie_art_rehosted_by_wiki",
+      "notes": "空境电影版礼园制服宣传立绘，Wiki转载；非FGO。"
+    },
+    {
+      "id": "keita",
+      "name": "凑启太",
+      "status": "provisional",
+      "qualityIssues": [
+        "当前可靠电影截图带惊惧表情，尚未满足平静表情要求。"
+      ],
+      "sourceUrl": "https://static.wikia.nocookie.net/typemoon/images/d/df/KeitaMinato.png/revision/latest?cb=20181228031509",
+      "sourcePage": "https://typemoon.fandom.com/wiki/Keita_Minato",
+      "sourceMedia": "《空之境界》第三章《痛觉残留》电影正片截图",
+      "sourceWork": null,
+      "sourceType": "third-party reprint of identified official source",
+      "notes": [
+        "可核实的本作截图，表情带惊惧且俯视构图；未找到足够清晰的平静站姿。"
+      ]
+    },
+    {
+      "id": "tomoe",
+      "name": "臙条巴",
+      "status": "complete",
+      "qualityIssues": [],
+      "sourceUrl": "https://www.karanokyoukai.com/archive/images/images-c5/chap5_cut/p020.jpg",
+      "sourcePage": "https://www.karanokyoukai.com/archive/chapter5.html",
+      "sourceMedia": null,
+      "sourceWork": null,
+      "sourceType": "official_movie_website",
+      "notes": "第五章电影官网场景图，绿色外套，平静站姿。"
+    },
+    {
+      "id": "araya",
+      "name": "荒耶宗莲",
+      "status": "complete",
+      "qualityIssues": [],
+      "sourceUrl": "https://static.wikia.nocookie.net/typemoon/images/b/b6/Araya-Movie_5-02_1.png/revision/latest?cb=20120803074929",
+      "sourcePage": "https://typemoon.fandom.com/wiki/File:Araya-Movie_5-02_1.png",
+      "sourceMedia": null,
+      "sourceWork": "空之境界 第五章 矛盾螺旋",
+      "sourceType": "movie_image_rehosted_by_wiki",
+      "notes": "第五章电影单人上半身截图；黑色长外套、念珠、原画阴影。Wiki转载，与官网第五章荒耶人物卡及p007核对。"
+    },
+    {
+      "id": "alba",
+      "name": "柯尼勒斯·阿鲁巴",
+      "status": "complete",
+      "qualityIssues": [],
+      "sourceUrl": "https://static.wikia.nocookie.net/typemoon/images/3/38/Cornelius_Alba.png/revision/latest?cb=20240115174058",
+      "sourcePage": "https://typemoon.fandom.com/wiki/File:Cornelius_Alba.png",
+      "sourceMedia": null,
+      "sourceWork": "空之境界 第五章 矛盾螺旋",
+      "sourceType": "movie_image_rehosted_by_wiki",
+      "notes": "空境电影版红礼帽与红长外套立绘，截取腰部以上。Wiki转载，与官网第五章阿鲁巴人物卡及电影设定稿核对；不是Fate/Zero年轻版。"
+    },
+    {
+      "id": "misaya",
+      "name": "黄路美沙夜",
+      "status": "complete",
+      "qualityIssues": [],
+      "sourceUrl": "https://static.wikia.nocookie.net/typemoon/images/1/1b/Knk6_ouji.jpg/revision/latest?cb=20201122104849",
+      "sourcePage": "https://typemoon.fandom.com/wiki/File:Knk6_ouji.jpg",
+      "sourceMedia": null,
+      "sourceWork": "空之境界 第六章 忘却录音",
+      "sourceType": "movie_image_rehosted_by_wiki",
+      "notes": "第六章电影截图；礼园制服、紫色长发、正面平静表情。Wiki转载，与官网第六章黄路人物卡交叉核对。"
+    },
+    {
+      "id": "satsuki",
+      "name": "玄雾皋月",
+      "status": "complete",
+      "qualityIssues": [],
+      "sourceUrl": "https://static.wikia.nocookie.net/typemoon/images/3/36/Knk6_kurokiri.jpg/revision/latest?cb=20201122104002",
+      "sourcePage": "https://typemoon.fandom.com/wiki/File:Knk6_kurokiri.jpg",
+      "sourceMedia": null,
+      "sourceWork": "空之境界 第六章 忘却录音",
+      "sourceType": "movie_image_rehosted_by_wiki",
+      "notes": "第六章电影截图；短发、眼镜、教师西装。Wiki转载，与官网第六章玄雾人物卡交叉核对。"
+    },
+    {
+      "id": "fumio",
+      "name": "绀野文绪",
+      "status": "complete",
+      "qualityIssues": [],
+      "sourceUrl": "https://static.wikia.nocookie.net/typemoon/images/a/aa/Konno.png/revision/latest?cb=20210104221308",
+      "sourcePage": "https://typemoon.fandom.com/wiki/Konno_Fumio",
+      "sourceMedia": "天空すふぃあ／奈須きのこ《空之境界 the Garden of sinners》官方漫画第61话：忘却录音第五回",
+      "sourceWork": null,
+      "sourceType": "third-party reprint of identified official source",
+      "notes": [
+        "未确认电影版对应人物形象，按要求采用官方漫画并保留黑白。",
+        "原作官方连载页：https://sai-zen-sen.jp/comics/karanokyoukai/；此文件来自Wiki转载，不是官方服务器文件。"
+      ]
+    },
+    {
+      "id": "hayama",
+      "name": "叶山英雄",
+      "status": "provisional",
+      "qualityIssues": [
+        "可靠电影图仅头肩构图，缺少更完整上半身，待替换。"
+      ],
+      "sourceUrl": "https://static.wikia.nocookie.net/typemoon/images/b/bc/Hayama.png/revision/latest?cb=20210105020045",
+      "sourcePage": "https://typemoon.fandom.com/wiki/Hideo_Hayama",
+      "sourceMedia": "《空之境界》第六章《忘却录音》电影正片截图",
+      "sourceWork": null,
+      "sourceType": "third-party reprint of identified official source",
+      "notes": [
+        "小说称叶山英雄；电影名叶山秀雄，保留必要别名。",
+        "单角色头肩像，皱眉表情；原图未提供更多躯干。"
+      ]
+    },
+    {
+      "id": "kaori",
+      "name": "橘佳织",
+      "status": "provisional",
+      "qualityIssues": [
+        "现有电影截图为排除背景同学而裁得过窄，且头顶截断、神态不安，未达到成品构图要求。"
+      ],
+      "sourceUrl": "https://static.wikia.nocookie.net/typemoon/images/b/b8/Kaori.png/revision/latest?cb=20210320003031",
+      "sourcePage": "https://typemoon.fandom.com/wiki/Kaori_Tachibana",
+      "sourceMedia": "《空之境界》第六章《忘却录音》电影正片截图",
+      "sourceWork": null,
+      "sourceType": "third-party reprint of identified official source",
+      "notes": [
+        "为排除背景同学只取中央主体，原图头顶已截断；表情不安。",
+        "此项为候选，构图/平静表情不足，不能按完全合格交付计数。"
+      ]
+    },
+    {
+      "id": "takayuki",
+      "name": "臙条孝之",
+      "status": "provisional",
+      "qualityIssues": [
+        "可靠电影图仅头肩构图，缺少更完整上半身，待替换。"
+      ],
+      "sourceUrl": "https://static.wikia.nocookie.net/typemoon/images/4/44/TakayukiEnjou.png/revision/latest?cb=20211003004728",
+      "sourcePage": "https://typemoon.fandom.com/wiki/Takayuki_Enjou",
+      "sourceMedia": "《空之境界》第五章《矛盾螺旋》电影正片截图，臙条巴之父",
+      "sourceWork": null,
+      "sourceType": "third-party reprint of identified official source",
+      "notes": [
+        "单角色头肩像；原图没有更多躯干部位。"
+      ]
+    },
+    {
+      "id": "kaede",
+      "name": "臙条枫",
+      "status": "complete",
+      "qualityIssues": [],
+      "sourceUrl": "https://cdn.myanimelist.net/images/characters/8/150355.jpg",
+      "sourcePage": "https://myanimelist.net/character/21288/Kaede_Enjou/pics",
+      "sourceMedia": "《空之境界》第五章《矛盾螺旋》电影正片截图，臙条巴之母",
+      "sourceWork": null,
+      "sourceType": "third-party reprint of identified official source",
+      "notes": [
+        "针对原候选柔焦低清问题替换为电影中平静表情、头部完整的单角色上半身截图。",
+        "源文件225×350，输出按高度等比放大约1.10倍；原始像素仍较小，保留清晰度限制说明。"
+      ]
+    },
+    {
+      "id": "grandfather",
+      "name": "两仪式的祖父",
+      "status": "provisional",
+      "qualityIssues": [
+        "保留官方黑白人物设定；尚缺清楚完整的电影上半身彩色图，当前只有头肩设定。"
+      ],
+      "sourceUrl": "https://static.wikia.nocookie.net/typemoon/images/0/09/ShikiGrandfather.png/revision/latest?cb=20181228221910",
+      "sourcePage": "https://typemoon.fandom.com/wiki/Grandpa_Ryougi",
+      "sourceMedia": "武内崇《春と月と空と》收录《空之境界》电影祖父人物设定",
+      "sourceWork": null,
+      "sourceType": "third-party reprint of identified official source",
+      "notes": [
+        "保留原始黑白电影设定；裁掉下方设计注释，不擅自补色。",
+        "未取得足够清晰且适合对话的电影彩色截图。"
+      ]
+    }
+  ]
+}
