@@ -1,6 +1,5 @@
 {
   "world": "Kara no Kyoukai",
-  "scope": "V2.3 referenced characters only",
   "characters": [
     {
       "id": "shiki",
@@ -67,12 +66,12 @@
       "name": "巫条雾绘",
       "status": "complete",
       "qualityIssues": [],
-      "sourceUrl": "https://www.karanokyoukai.com/archive/images/images-c1/chap1_cut/p015.jpg",
-      "sourcePage": "https://www.karanokyoukai.com/archive/index.html",
+      "sourceUrl": "https://static.wikia.nocookie.net/typemoon/images/5/5b/Kirie.jpg/revision/latest?cb=20100404175141",
+      "sourcePage": "https://typemoon.fandom.com/wiki/File:Kirie.jpg",
       "sourceMedia": null,
-      "sourceWork": "空之境界 第一章 俯瞰风景",
-      "sourceType": "official_movie_website",
-      "notes": "第一章电影官网场景图，雾绘的第二身体，白色病服与黑色长发。裁为单人上半身，保留电影原始夜景与微发光效果。"
+      "sourceWork": "空之境界 第一章 俯瞰风景（电影造型彩图，原出版页未核实）",
+      "sourceType": "movie_design_illustration_rehosted_by_wiki",
+      "notes": "替换为748×1204清晰巫条雾绘电影造型半身彩图；来源为TYPE-MOON Wiki转载，ACDB电影角色页亦使用同图。Wiki静态文件2010年已收录，非FGO素材。与电影官网白病服、黑色长发及脸型核对一致；转载页未注明原出版物/页码，因此不称作官网直接提供的原图。保留原画与扫描质感。"
     },
     {
       "id": "azaka",
@@ -185,14 +184,16 @@
     {
       "id": "araya",
       "name": "荒耶宗莲",
-      "status": "complete",
-      "qualityIssues": [],
-      "sourceUrl": "https://static.wikia.nocookie.net/typemoon/images/b/b6/Araya-Movie_5-02_1.png/revision/latest?cb=20120803074929",
-      "sourcePage": "https://typemoon.fandom.com/wiki/File:Araya-Movie_5-02_1.png",
+      "status": "provisional",
+      "qualityIssues": [
+        "电影雨夜原图光线偏暗且为举臂姿势；已修正头肩特写为腰部以上，仍缺清晰、平静站姿的高分辨率电影版素材。"
+      ],
+      "sourceUrl": "https://www.karanokyoukai.com/archive/images/images-c7/chap7_cut/p007.jpg",
+      "sourcePage": "https://www.karanokyoukai.com/archive/chapter7.html",
       "sourceMedia": null,
-      "sourceWork": "空之境界 第五章 矛盾螺旋",
-      "sourceType": "movie_image_rehosted_by_wiki",
-      "notes": "第五章电影单人上半身截图；黑色长外套、念珠、原画阴影。Wiki转载，与官网第五章荒耶人物卡及p007核对。"
+      "sourceWork": "空之境界 第七章 杀人考察（后）",
+      "sourceType": "official_movie_website",
+      "notes": "改用第七章官网电影原图，保留头部到腰部的单人构图，避免此前头肩特写。原片为雨夜举臂姿势，光线偏暗；已找到的ufotable设定页只有467×334，不能无损提取清晰半身，故此项保留质量未解决状态。"
     },
     {
       "id": "alba",
